@@ -1,0 +1,295 @@
+/* body{
+    background: #fff;
+   
+}
+.hero-section {
+    background: #f8f7f7;
+    display: flex;
+    align-items: center; 
+    justify-content: space-between;
+    padding: 60px 80px;
+    animation-duration: .4s;
+}
+.titre {
+    width: 50%;
+}
+h1{
+    color: #0A1F44;
+    font-size: 40px;
+    font-weight: bold;
+}
+p{
+    color: #4B5563;
+    font-size: 18px;
+    font-weight: normal;
+    margin-top: 15px;
+}
+img{
+    width: 20%;
+}
+
+.hero-section {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 0.9s ease forwards;
+}
+
+.hero-section:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+span{
+    color: red;
+}
+
+.content{
+    padding: 10px;
+    background: #4B5563;
+}
+.besion{
+    text-align: center;
+}
+.besion h2{
+    background: linear-gradient(90deg, #09c0e5, #005bea);
+    font-size: 50px;
+    font-weight: 600;
+}
+.besion p{
+    color: #fff;
+    font-style: italic;
+}
+.present li{
+    color: #fff;
+    font-size: 16px;
+    font-weight: 400;
+}
+.present h2{
+    color: #09c0e5;
+}
+.section-content {
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+.present {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 0.8s ease forwards;
+}
+
+.present:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.present:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+.present:nth-child(4) {
+    animation-delay: 4s;
+}
+
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.btn-demo {
+    background: #09c0e5;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 25px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn-demo:hover {
+    transform: scale(0 0 0.3);
+    font-size: 16px;
+    background: #005bea;
+} */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #181818;
+    min-height: 100vh;
+}
+
+/* ===== HERO SECTION ===== */
+.hero-section {
+    background: #111;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 80px;
+    border-bottom: 1px solid #2a0000;
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 0.9s ease forwards;
+}
+
+.titre {
+    width: 55%;
+}
+
+h1 {
+    color: #fff;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+p {
+    color: #aaa;
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+img {
+    width: 20%;
+}
+
+span {
+    color: #bd0404;
+}
+
+/* ===== SECTION CONTENU ===== */
+.content {
+    padding: 60px 40px;
+    background: #181818;
+}
+
+.section-content {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.besion {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.besion h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.besion p {
+    color: #aaa;
+    font-style: italic;
+    font-size: 15px;
+    margin-top: 8px;
+}
+
+/* ===== CARDS PRESENT ===== */
+.present {
+    background: #0f0f0f;
+    border: 1px solid #bd0404;
+    border-radius: 16px;
+    padding: 28px 30px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 0.8s ease forwards;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.present:hover {
+    background: #1a0000;
+    transform: translateY(-3px);
+}
+
+.present:nth-child(2) { animation-delay: 0.2s; }
+.present:nth-child(3) { animation-delay: 0.4s; }
+.present:nth-child(4) { animation-delay: 0.6s; }
+
+.present h2 {
+    color: #bd0404;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.present ul {
+    list-style: none;
+    padding: 0;
+}
+
+.present li {
+    color: #ccc;
+    font-size: 14px;
+    font-weight: 400;
+    padding: 7px 0;
+    border-bottom: 1px solid #1a1a1a;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.present li::before {
+    content: "▸";
+    color: #bd0404;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.present li:last-child {
+    border-bottom: none;
+}
+
+.logo img {
+    width: 80px;
+    opacity: 0.85;
+}
+
+/* ===== BOUTON ===== */
+.btn-demo {
+    display: block;
+    margin: 40px auto 0;
+    background: #bd0404;
+    color: #fff;
+    padding: 13px 35px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-demo:hover {
+    background: #9c1414;
+    transform: scale(1.05);
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

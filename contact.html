@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - JIM DIESEL</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <section class="hero-section">
+        <div class="titre">
+            <h2>Contact</h2>
+            <p>Nous sommes disponibles pour vous aider</p>
+        </div>
+
+        <div class="container">
+            <!-- INFORMATIONS -->
+            <div class="information">
+                <h3>Nos coordonnées</h3>
+                <ul>
+                    <li><span class="icon">📍</span>237 Douala, Cameroun</li>
+                    <li><span class="icon">📧</span>Info@jimdieselgmail.com</li>
+                    <li><span class="icon">📞</span>+237 654 060 489</li>
+                    <li><span class="icon">🌐</span>www.jim.com</li>
+                    <li><span class="icon">🕐</span>Lun - Ven : 8h00 - 18h00</li>
+                </ul>
+            </div>
+
+            <!-- FORMULAIRE -->
+            <div class="formulaire">
+                <h3>Envoyez-nous un message</h3>
+                <form id="form-contact">
+                    <div class="input-box">
+                        <label for="nom">Nom complet</label>
+                        <input type="text" id="nom" placeholder="Entrez votre nom">
+                        <p class="err" id="err_nom"></p>
+                    </div>
+                    <div class="input-box">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="Entrez votre email">
+                        <p class="err" id="err_email"></p>
+                    </div>
+                    <div class="input-box">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" placeholder="Entrez votre message"></textarea>
+                        <p class="err" id="err_message"></p>
+                    </div>
+                    <div class="btn">
+                        <button type="button" id="btn-envoyer">Envoyer</button>
+                    </div>
+                    <p id="msg-succes"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="./contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription administrateur</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="inscription_admin.css">
+</head>
+<body>
+    <div class="container">
+        <div class="titre">
+            <h2>Inscription utilisateur</h2>
+        </div>
+        <form  id="admin" action="user.php" method="post">
+            <div class="input-box">
+                <label for="nom">Nom</label>
+                <input type="text" name="nom" id="nom" placeholder="Entrez votre nom" required>
+                <p id="result"></p>
+            </div>
+            <div class="input-box">
+                <label for="prenom">Prenom</label>
+                <input type="text" name="prenom" id="prenom" placeholder="Entrez votre Prenom" required>
+                <p id="resulta"></p>
+            </div>
+            <div class="input-box">
+                <label for="niveau">Niveau</label>
+                <input type="text" name="niveau_poste" id="niveau" placeholder="Entrez votre niveau" required>
+                <p id="resultb"></p>
+            </div>
+            <div class="input-box">
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" placeholder="Entrez votre Email" required>
+                <p id="resultc"></p>
+            </div>
+            <div class="input-box">
+                <label for="pwd">Mot de passe</label>
+                <input type="password" name="password" id="pwd" placeholder="Entrez votre Mot de passe">
+                <i class="fa-solid fa-eye"></i>
+                <p id="result_pwd"></p>
+            </div>
+            <div class="btn">
+                <button type="button" name="btn" id="btn" onclick="envoyer()" >Envoyer</button>
+            </div>
+            <p id="msgSucces"></p>
+       </form>
+    </div>
+
+    <!-- <script src="./user.js"></script> -->
+         <!-- Vos scripts personnalisés -->
+    <script src="./tableau.js"></script>
+
+    <script>
+        // 1. Initialisation des compteurs visuels depuis le localStorage pour garder une trace
+        let totalNotifs = parseInt(localStorage.getItem('nb_notifs_admin')) || 0;
+        const badge = document.getElementById('badge-notif');
+        const carteNotifs = document.getElementById('notifications');
+        const carteUsers = document.getElementById('users');
+        const tbodyUsers = document.getElementById('tbody-users');
+
+        // Fonction pour mettre à jour l'affichage des badges
+        function rafraichirCompteurs() {
+            if (totalNotifs > 0) {
+                badge.textContent = totalNotifs;
+                badge.style.display = 'flex'; // Affiche la bulle rouge
+                carteNotifs.textContent = totalNotifs;
+            } else {
+                badge.style.display = 'none';
+                carteNotifs.textContent = "0";
+            }
+        }
+        rafraichirCompteurs();
+
+        // 2. Connexion à Pusher (Remplacez par vos futures clés Pusher gratuites)
+        const pusher = new Pusher('VOTRE_APP_KEY', {
+            cluster: 'VOTRE_CLUSTER'
+        });
+
+        // 3. Écoute du canal des inscriptions
+        const channel = pusher.subscribe('inscription-channel');
+        channel.bind('nouvel-utilisateur', function(data) {
+            
+            // Action A : Mettre à jour les compteurs
+            totalNotifs++;
+            localStorage.setItem('nb_notifs_admin', totalNotifs);
+            rafraichirCompteurs();
+
+            // Incrémenter le nombre total d'utilisateurs affiché sur la carte
+            let nbActuelUsers = parseInt(carteUsers.textContent) || 0;
+            carteUsers.textContent = nbActuelUsers + 1;
+
+            // Action B : Injecter la nouvelle ligne en haut du tableau en temps réel
+            // Les variables (data.nom, data.prenom, etc.) proviendront de votre script PHP d'inscription
+            const nouvelleLigne = document.createElement('tr');
+            nouvelleLigne.innerHTML = `
+                <td><input type="checkbox" name=""></td>
+                <td style="color: #fff; font-weight: bold; background: rgba(0, 128, 0, 0.2);">${data.nom}</td>
+                <td style="color: #fff; background: rgba(0, 128, 0, 0.2);">${data.prenom}</td>
+                <td style="color: #fff; background: rgba(0, 128, 0, 0.2);">${data.niveau_poste}</td>
+                <td style="color: #fff; background: rgba(0, 128, 0, 0.2);">${data.email}</td>
+                <td style="color: #fff; background: rgba(0, 128, 0, 0.2);">${data.date_inscription}</td>
+                <td>
+                    <button class="btn-voir"> <i class="fa-solid fa-eye"></i> Voir</button>
+                    <button class="btn-modifier"> <i class="fa-solid fa-pen-to-square"></i> Modifier</button>
+                    <button class="btn-supprimer" onclick="confirmerSuppression(${data.id}, '${data.nom}')">
+                        <i class="fa-solid fa-trash"></i> Supprimer
+                    </button>
+                </td>
+            `;
+
+            // Ajoute la ligne tout en haut du corps du tableau
+            tbodyUsers.insertBefore(nouvelleLigne, tbodyUsers.firstChild);
+        });
+    </script>
+
+
+</body>
+</html>

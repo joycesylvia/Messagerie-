@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+    background: #2a2a2a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+.container{
+  
+    border: 2px solid #151515;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding: 20px 10px;
+    border: none;
+    outline: none;
+    box-shadow: 0 60px 20px rgba(88, 120, 85, 0.133);
+}
+.container .photo {
+    border: 2px solid rgb(128, 19, 0);
+    margin-top: 30px;
+    padding: 100px;
+    width: 40%;
+    border-radius: 10px 10px 10px 10px ;
+}
+label{
+    color: #eee;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+input{
+    border: none;
+    outline: none;
+    background: transparent;
+    border-bottom:1px solid #da0a0a ;
+}

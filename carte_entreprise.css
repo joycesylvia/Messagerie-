@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #070707;
+}
+.container{
+    border: 2px solid green;
+    padding: 10px;
+    border: none;
+    outline: none;
+    box-shadow: 0 60px 20px #f00d0d;
+}
+.titre{
+    padding: 16px 20px;
+    border-radius: 12px;
+    text-align: center;
+    background: #9c1414;
+    margin-bottom: 10px;
+}
+.titre h2{
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+}
+#photo{
+    color: #9c1414;
+}
+img{
+    width: 100%;
+}
+.input-box{
+    padding: 10px;
+    margin: 5px;
+    width: 100%;
+    border: 5px 5px 5px 5px ;
+    
+}
+#naissace {
+    color: #706c6c;
+}
+input{
+    padding: 10px;
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #fff;
+    font-size: 16px;
+    font-weight: 400;
+}
+input:focus {
+    outline: none;
+    border-bottom-color: #f00d0d;
+}
+label{
+    margin: 5px;
+    color: #fff;
+    display: block;
+} 
+.btn{
+    text-align: center;
+}
+button{
+    padding: 10px;
+    width: 50%;
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 400;
+    background: #f00d0d;
+    cursor: pointer;
+    transition: 0.3 ease;
+}
+button:hover{
+    background: #9c1414;
+    transform: scale(1.03);
+}
+i {
+    color: red;
+}

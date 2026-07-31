@@ -1,0 +1,268 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body{
+    background-color: #2a2a2a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container {
+    background: #1a1414;
+    border: 2px solid;
+    padding: 30px;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    box-shadow: 0 60px 20px #4e4c4c;
+}
+.titre{
+    padding: 20px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 400;
+    background: #e42626;
+    color: #ffff;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+.input-box {
+    padding: 30px;
+    
+}
+label{
+    color: #fff;
+    display: block;
+}
+#select {
+    text-align: center;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 400;
+}
+.input-box input {
+    padding: 10px;
+    width: 100%;
+    border: none;
+    outline: none;
+    border-radius: 10px ;
+    font-size: 14px;
+    font-weight: 400;
+    font-family: inherit;
+    text-align: center;
+}
+.input-inline:hover {
+    transform: translateX(4px);
+}
+.btn{
+    text-align: center;
+}
+button{
+    padding: 10px;
+    width: 50%;
+    border: none;
+    outline: none;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: inherit;
+    cursor: pointer;
+    color: #fff;
+    background: #d30f0f;
+}
+button:hover {
+    background: #a81010;
+} */
+
+/* =====================
+   RESET & BASE
+   ===================== */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =====================
+   BODY
+   ===================== */
+body {
+    font-family: 'DM Sans', 'Segoe UI', sans-serif;
+    background-color: #141414;
+    background-image: radial-gradient(ellipse 70% 50% at 50% 0%, rgba(228, 38, 38, 0.1) 0%, transparent 70%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 24px;
+}
+
+/* =====================
+   CONTAINER (carte principale)
+   ===================== */
+.container {
+    background: #1c1c1c;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 20px;
+    width: 100%;
+    max-width: 440px;
+    overflow: hidden;
+    box-shadow: 0 32px 64px rgba(0, 0, 0, 0.6);
+    animation: fadeUp 0.4s ease;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(18px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* =====================
+   TITRE (header rouge)
+   ===================== */
+.titre {
+    padding: 26px 32px 22px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 500;
+    background: linear-gradient(135deg, #e42626 0%, #b81c1c 100%);
+    color: #fff;
+    letter-spacing: 0.01em;
+    line-height: 1.4;
+    position: relative;
+    overflow: hidden;
+}
+
+.titre::after {
+    content: '';
+    position: absolute;
+    top: -24px;
+    right: -24px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.06);
+    pointer-events: none;
+}
+
+/* =====================
+   CHAMPS (zone label + input)
+   ===================== */
+.input-box {
+    padding: 18px 28px 4px;
+}
+
+label {
+    display: block;
+    color: #999;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    margin-bottom: 7px;
+}
+
+/* =====================
+   INPUTS & SELECT
+   ===================== */
+.input-box input,
+#select {
+    width: 100%;
+    padding: 11px 16px;
+    background: #272727;
+    border: 1.5px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    color: #f0f0f0;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 400;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+#select {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23888' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    background-color: #272727;
+    padding-right: 38px;
+    cursor: pointer;
+}
+
+#select option {
+    background: #272727;
+    color: #f0f0f0;
+}
+
+.input-box input:focus,
+#select:focus {
+    border-color: #e42626;
+    box-shadow: 0 0 0 3px rgba(228, 38, 38, 0.15);
+    background: #2e2e2e;
+}
+
+.input-box input::placeholder {
+    color: #555;
+}
+
+.input-box input.error,
+#select.error {
+    border-color: #ff6b6b;
+    box-shadow: 0 0 0 3px rgba(255, 107, 107, 0.12);
+}
+
+/* =====================
+   MESSAGES D'ERREUR / SUCCES
+   ===================== */
+p[id^="res_"] {
+    font-size: 12px;
+    min-height: 18px;
+    margin-top: 5px;
+    color: #ff6b6b;
+    padding-left: 2px;
+}
+
+/* =====================
+   BOUTON
+   ===================== */
+.btn {
+    text-align: center;
+    padding: 20px 28px 28px;
+}
+
+button {
+    padding: 13px 0;
+    width: 60%;
+    border: none;
+    outline: none;
+    border-radius: 50px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    color: #fff;
+    background: #e42626;
+    letter-spacing: 0.02em;
+    box-shadow: 0 4px 20px rgba(228, 38, 38, 0.35);
+    transition: background 0.2s, box-shadow 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background: #c01010;
+    box-shadow: 0 6px 28px rgba(228, 38, 38, 0.5);
+}
+
+button:active {
+    transform: scale(0.97);
+}

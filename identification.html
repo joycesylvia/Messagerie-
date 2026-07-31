@@ -1,0 +1,60 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Identification</title>
+    <link rel="stylesheet" href="identification.css">
+</head>
+<body>
+    <div class="container">
+        <div class="titre">
+            <h2>Souhaitez vous vous identifiez </h2>
+            <p>Nous assurons votre identité et votre sécurité est notre priorité</p>
+        </div>
+        <div class="btn">
+            <button type="submit" onclick="admin()">Administrateur</button>
+            <button type="submit" id="user">Utilisateur</button>
+        </div>
+    </div>
+
+    <script src="./identification.js"></script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Identification</title>
+    <link rel="stylesheet" href="identification.css">
+</head>
+<body>
+    <div class="container">
+        <div class="titre">
+            <h2>Qui êtes-vous ?</h2>
+            <p>Votre identité et votre sécurité sont notre priorité.</p>
+        </div>
+
+        <div class="cards">
+            <div class="card" id="card-admin" onclick="redirectAdmin()">
+                <div class="card-icon">🛡️</div>
+                <h3>Administrateur</h3>
+                <p>Gérez vos cartes d'identité numériques et votre organisation.</p>
+                <button type="button">Continuer</button>
+            </div>
+
+            <div class="card" id="card-user" onclick="redirectUser()">
+                <div class="card-icon">👤</div>
+                <h3>Utilisateur</h3>
+                <p>Accédez à votre carte d'identité numérique personnelle.</p>
+                <button type="button">Continuer</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./identification.js"></script>
+</body>
+</html>

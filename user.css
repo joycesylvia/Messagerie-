@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body{
+    background: linear-gradient(135deg,#09061e,#090523,#0e0a2b);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+.container {
+    border: 2px solid;
+    padding: 20px;
+    background: #181c38;
+    background: transparent;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    box-shadow: 0 60px 20px #161143;
+}
+.titre {
+    border: 1px solid;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    background: linear-gradient(90deg,#0b053e,#222525,#100d2d);
+    color: #05849b;
+    border: none;
+    outline: none;
+}
+form {
+    width: 100%;
+}
+.input-box {
+    padding: 15px;
+}
+.input-box label {
+    color: #9c9898;
+    font-size: 18px;
+    font-weight: 400;
+}
+input {
+    width: 100%;
+    padding: 5px;
+    font-size: 18px;
+    font-weight: 400;
+    color: #fff;
+    /* border-radius: 5px; */
+    background: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #eee;
+}
+input::placeholder{
+    color: #3d3227;
+}
+.sec{
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #f6f3f3;
+    border-bottom: 1px solid #eee;
+    width: 100%;
+    padding: 5px;
+    font-size: 18px;
+    font-weight: 400;
+}
+.btn{
+    padding: 15px;
+    text-align: center;
+}
+button{
+    width: 50%;
+    padding: 10px;
+    border-radius: 10px;
+    background: linear-gradient(90deg,#3a3284,#744b9d);
+    border: none;
+    outline: none;
+    font-size: 18px;
+    font-weight: 400;
+    color: #eeee;
+    cursor: pointer;
+}

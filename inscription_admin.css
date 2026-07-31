@@ -1,0 +1,233 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body{
+    background: linear-gradient(135deg,#09061e,#090523,#0e0a2b);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+.container {
+    border: 2px solid;
+    padding: 20px;
+    background: #181c38;
+    background: transparent;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    box-shadow: 0 60px 20px #161143;
+}
+.titre {
+    border: 1px solid;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    background: linear-gradient(90deg,#0b053e,#222525,#100d2d);
+    color: #05849b;
+    border: none;
+    outline: none;
+}
+form {
+    width: 100%;
+}
+.input-box {
+    padding: 15px;
+}
+.input-box label {
+    color: #9c9898;
+    font-size: 18px;
+    font-weight: 400;
+}
+input {
+    width: 100%;
+    padding: 5px;
+    font-size: 18px;
+    font-weight: 400;
+    color: #fff;
+    background: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #eee;
+}
+input::placeholder{
+    color: #3d3227;
+}
+.input-inline:hover {
+    transform: translateX(4px);
+}
+.sec{
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #0f349b;
+    border-bottom: 1px solid #eee;
+    width: 100%;
+    padding: 5px;
+    font-size: 18px;
+    font-weight: 400;
+}
+.btn{
+    padding: 15px;
+    text-align: center;
+}
+button{
+    width: 50%;
+    padding: 10px;
+    border-radius: 10px;
+    background: rgb(224, 188, 55);
+    border: none;
+    outline: none;
+    font-size: 18px;
+    font-weight: 400;
+    color: #fff;
+    cursor: pointer;
+} */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #181818;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background: #0f0f0f;
+    border: 1px solid #bd0404;
+    border-radius: 20px;
+    padding: 30px 20px;
+    box-shadow: 0 20px 60px rgba(189, 4, 4, 0.2);
+    width: 100%;
+    max-width: 500px;
+}
+
+.titre {
+    padding: 16px 20px;
+    border-radius: 12px;
+    text-align: center;
+    background: #9c1414;
+    margin-bottom: 10px;
+}
+label {
+    display: block;
+}
+
+.titre h2 {
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+form {
+    width: 100%;
+}
+
+.input-box {
+    padding: 12px 15px;
+}
+
+.input-box label {
+    color: #aaa;
+    font-size: 14px;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.input-box p {
+    color: #ff6b6b;
+    font-size: 12px;
+    margin-top: 4px;
+    min-height: 16px;
+}
+
+input {
+    width: 100%;
+    padding: 8px 4px;
+    font-size: 15px;
+    font-weight: 400;
+    color: #fff;
+    background: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #333;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-bottom-color: #bd0404;
+    
+}
+
+input::placeholder {
+    color: #555;
+    font-size: 14px;
+}
+
+.sec {
+    background: #181818;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #333;
+    border-radius: 6px;
+    color: #fff;
+    width: 100%;
+    padding: 8px 4px;
+    font-size: 15px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: border-color 0.3s;
+}
+
+.sec:focus {
+    border-bottom-color: #bd0404;
+}
+
+.sec option {
+    background: #181818;
+    color: #fff;
+}
+
+.btn {
+    padding: 15px;
+    text-align: center;
+}
+
+button {
+    width: 60%;
+    padding: 12px;
+    border-radius: 30px;
+    background: #bd0404;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #9c1414;
+    transform: scale(1.03);
+}
+
+#message {
+    color: #4caf50;
+    font-size: 13px;
+    margin-top: 10px;
+    min-height: 18px;
+}

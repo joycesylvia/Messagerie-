@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renseignement de l'organisation</title>
+    <link rel="stylesheet" href="organisation.css">
+</head>
+<body>
+    <div class="container">
+        <div class="titre">
+            <h2>Veuillez renseigner votre organisation</h2>
+        </div>
+        <form onclick="continu(event)" action="" method="post">
+            <div class="input-box">
+                <label for="nom">Nom de l'organisation</label>
+                <input type="text" name="" id="nom" placeholder="EX:lycée de ngodi bakoko">
+                <p id="res_nom"></p>
+            </div>
+            <div class="input-box">
+                <label for="#">Type d'organisation</label>
+                <!-- ✅ correct : sortir le <p> du <select> -->
+                <select name="select" id="select" class="sec">
+                    <option value="">-- Choisir --</option>
+                    <option value="Ecole">École</option>
+                    <option value="Entreprise">Entreprise</option>
+                </select>
+                <p id="res_select"></p>  <!-- ✅ -->
+            </div>
+            <div class="input-box">
+                <label for="#">Localisation</label>
+                <input type="text" name="" id="location" placeholder="Ex:DOUALA">
+                <p id="res_location"></p>
+            </div>
+            <div class="input-box">
+                <label for="#">Email de contact</label>
+                <input type="email" id="email_org" placeholder="EX : Contact@organisation.com">
+                <p id="res_email"></p>
+            </div>
+            <div class="btn">
+                <button type="button" id="btn">Continue -></button>
+            </div>
+        </form>
+    </div>
+
+    <script src="./organisation.js"></script>
+</body>
+</html>

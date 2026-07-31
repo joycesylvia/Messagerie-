@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>generation</title>
+    <link rel="stylesheet" href="carte_ecole.css">
+</head>
+<body>
+    <div class="container">
+        <div class="titre">
+            <h2>Conception des données</h2>
+        </div>
+        <form onsubmit="envoyer(event)" action="" method="post">
+            <div class="input-box">
+                <input type="file" name="photo" id="photo" alt="photo" accept="image*/">
+            </div>
+            <div class="input-box">
+                <label for="#">Nom</label>
+                <input type="text" id="nom" name="nom" placeholder="Enter you name" required>
+            </div>
+            <div class="input-box">
+                <label for="#">prenom</label>
+                <input type="text" id="prenom" name="prenom" placeholder="surname" required>
+            </div>
+            <div class="input-box">
+                <label for="#">Matricule</label>
+                <input type="text" id="matricule" name="matricule" placeholder="Entrez votre matricule" required>
+            </div>
+            <div class="input-box">
+                <label for="#">Filière</label>
+                <input type="text" id="filiere" name="filiere" placeholder="Entrez votre filière" required>
+            </div>
+            <div class="input-box">
+                <label for="#">Niveau</label>
+                <input type="text" id="niveau" name="niveau" placeholder="Ex: PTI" required>
+            </div>
+            <div class="input-box">
+                <label for="#">Date de  naissance</label>
+                <input type="date" id="naissance" name="naissance" placeholder="Enter you date" required>
+            </div>
+            <div class="input-box">
+                <label for="#">Nationalité</label>
+                <input type="text" id="na" name="nationalite" placeholder="Entrez votre Nationalité" required>
+            </div>
+            <div class="input-box">
+                <label for="#">Numéro de la carte</label>
+                <input type="number" id="number" name="number" placeholder="Entrez le numéro votre carte" required>
+            </div>
+            <div class="btn">
+                <button type="button">Envoyer</button>
+            </div>
+        </form>
+
+    </div>
+
+    <script src="./conception.js"></script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body{
+    background: rgba(1, 129, 25, 0.267);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container{
+
+    border: 2px solid black;
+    outline: none;
+    border: none;
+    background: transparent;
+    box-shadow: 5px 60px 20px #2e6c53;
+}
+form{
+    width: 40%;
+} 
+.titre{
+    animation: unset 3ms infinite;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 20px;
+    padding: 10px;
+}
+.input-box{
+    padding: 10px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.input-box:focus{
+    border-color: #e42626;
+    box-shadow: 0 0 0 3px rgba(228, 38, 38, 0.15);
+    background: #2e2e2e;
+}
+.passe {
+    margin-left: 430px;   
+    margin-top: -20px;
+}
+input{
+    padding: 5px;
+    outline: none;
+    border: none;
+    background: transparent;
+    border-bottom: 2px solid #fff;
+    font-size: 16px;
+    font-weight: 400;
+}
+input::placeholder{
+    font-size: 16px;
+    font-weight: 400;
+    color: #2c2a2a;
+}
+label{
+    font-size: 18px;
+    font-weight: 600;
+    color: aliceblue;
+    margin: 5px;
+}
+.btn{
+    text-align: center;
+    width: 100%;
+    padding: 10px;
+    margin: 5px;
+}
+button{
+    padding: 10px;
+    margin: 5px;
+    font-size: 18px;
+    font-weight: 400;
+    width: 50%;
+    border-radius: 10px 10px 10px 10px;
+    border: none;
+    outline: none;
+    background: #03e903;
+    cursor: pointer;
+}
+button:hover{
+    transform: rotate(360deg);
+    transition: 2s;
+    background: #03e963;
+}
+.tipel{
+    text-align: center;
+    padding: 10px;
+} */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #181818;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: #0f0f0f;
+    border: 1px solid #bd0404;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(189, 4, 4, 0.2);
+    padding: 20px;
+}
+
+form {
+    width: 400px;
+}
+
+.titre {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 600;
+    color: #fff;
+    margin: 20px;
+    padding: 10px;
+    border-bottom: 1px solid #2a0000;
+}
+
+.input-box {
+    padding: 10px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    padding: 10px 5px;
+    outline: none;
+    border: none;
+    background: transparent;
+    border-bottom: 2px solid #444;
+    font-size: 16px;
+    font-weight: 400;
+    color: #fff;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #bd0404;
+}
+
+input::placeholder {
+    font-size: 14px;
+    font-weight: 400;
+    color: #555;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #aaa;
+    margin-bottom: 5px;
+}
+
+.passe {
+    text-align: right;
+    margin-top: -5px;
+    padding-right: 10px;
+}
+
+.passe a {
+    font-size: 12px;
+    color: #bd0404;
+    text-decoration: none;
+}
+
+.passe a:hover {
+    text-decoration: underline;
+}
+
+.btn {
+    text-align: center;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    width: 70%;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    background: #bd0404;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #9c1414;
+    transform: scale(1.03);
+}
+
+.tipel {
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+    color: #666;
+}
+
+.tipel a {
+    color: #bd0404;
+    text-decoration: none;
+}
+
+.tipel a:hover {
+    text-decoration: underline;
+}

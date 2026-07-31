@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion</title>
+    <link rel="stylesheet" href="connexion.css">
+</head>
+<body>
+    <form action="" method="post">
+        <div class="container">
+            <div class="titre">
+                <h2>Connexion</h2>
+            </div>
+            <div class="input-box">
+                <label for="#">Email</label>
+                <input type="email" id="email" placeholder="Enter your mail" required >
+            </div>
+            <div class="input-box">
+                <label for="#">Mot de passe</label>
+                <input type="password" id="pwd" placeholder="Enter your password" required>
+                <!-- <input type="checkbox" class="passe" name="" id="" onclick="pwd.type = this.checked ? 'text' : 'password' "> -->
+            </div>
+            <div class="btn">
+                <button type="button" onclick="connecter()">Se connecter</button>
+            <p id="msg_connexion"></p>
+            </div>
+            <div class="tipel">
+                <p>Pas encore de compte ?  <a href="identification.html">S'inscrire</a></p>
+            </div>
+        </div>
+    </form>
+
+    <script src="./connexion.js"></script>
+</body>
+</html>

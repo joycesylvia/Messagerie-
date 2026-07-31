@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body {
+    background: #2a2a2a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container {
+    background: #080707;
+    padding: 20px;
+    border: 2px solid;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    box-shadow: 0 30px 20px #090909;
+}
+h2 {
+    text-transform: uppercase;
+    color: #FFF;
+    font-size: 18px;
+}
+p {
+    padding: 10px;
+    color: #efe;
+    font-size: 14px;
+}
+.btn {
+    text-align: center;
+    padding: 20px;
+}
+button {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    width: 50%;
+    background: #b51f1f;
+    color: #FFF;
+    font-size: 16px;
+    font-weight: 400;
+}
+button:hover {
+    cursor: pointer;
+}

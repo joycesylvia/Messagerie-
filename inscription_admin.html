@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription administrateur</title>
+    <link rel="stylesheet" href="inscription_admin.css">
+</head>
+<body>
+    <div class="container">
+        <div class="titre">
+            <h2>Inscription administrateur</h2>
+        </div>
+        <form onclick="profil(event)" id="admin" action="inscription_admin.php" method="post">
+            <div class="input-box">
+                <label for="#">Nom</label>
+                <input type="text" name="nom" id="nom" placeholder="Entrez votre nom" required>
+                <p id="result"></p>
+            </div>
+            <div class="input-box">
+                <label for="#">Prenom</label>
+                <input type="text" name="prenom" id="prenom" placeholder="Entrez votre Prenom" required>
+                <p id="resulta"></p>
+            </div>
+            <div class="input-box">
+                <label for="#">Email</label>
+                <input type="email" name="email" id="email" placeholder="Entrez votre Email" required>
+                <p id="resultb"></p>
+            </div>
+            <!-- <div class="input-box">
+                <label for="#">Localisation</label>
+                <input type="text" name="location" id="location" placeholder="Entrez votre Localisation" required>
+                <p id="resultC"></p>
+            </div> -->
+            <div class="input-box">
+                <label for="#">Matricule</label>
+                <input type="text" name="matricule" id="matricule" placeholder="Entrez votre Matricule" required>
+                <p id="result_d"></p>
+            </div>
+            <div class="input-box">
+                <label for="#">Mot de passe</label>
+                <input type="password" name="pwd" id="pwd" placeholder="Entrez votre Mot de passe" required>
+                <p id="result_pwd"></p>
+            </div>
+            <div class="input-box">
+                <label for="#">confirmer votre mot de passe</label>
+                <input type="password" name="cpwd" id="cpwd" placeholder="veuillez confirmer votre mot de passe" required>
+                <p id="result_cpwd"></p>
+            </div>
+            <div class="input-box">
+                <label for="#">Code spécial</label>
+                <input type="password" name="code" id="code" placeholder="Entrez votre code spécial" required>
+                <p id="result_cp"></p>
+            </div>
+            <div class="btn">
+                <button type="button" name="btn" id="btn" onclick="envoyer()" >Envoyer</button>
+                <p id="message"></p>
+            </div>
+       </form>
+    </div>
+
+    <script src="./inscription_admin.js"></script>
+</body>
+</html>
